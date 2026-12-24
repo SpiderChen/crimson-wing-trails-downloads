@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spiderchen.github.io/crimson-wing-trails-downloads/sitemap.xml
