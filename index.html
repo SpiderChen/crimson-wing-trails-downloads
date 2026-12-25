@@ -177,7 +177,7 @@ body::before {
   z-index: 1;
   min-height: min(92vh, 760px);
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   overflow: hidden;
   border-bottom: 2px solid rgba(66, 232, 255, 0.32);
   background: #081830;
@@ -191,7 +191,7 @@ body::before {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 72% 38%;
+  object-position: 26% 32%;
   transform: scale(1.02);
 }
 .hero-bg::after {
@@ -199,14 +199,14 @@ body::before {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(96deg, rgba(5, 14, 29, 0.94) 0%, rgba(7, 19, 39, 0.84) 38%, rgba(7, 20, 42, 0.34) 68%, rgba(7, 18, 34, 0.12) 100%),
-    linear-gradient(180deg, rgba(5, 14, 29, 0.35) 0%, transparent 25%, transparent 74%, var(--bg) 100%);
+    linear-gradient(276deg, rgba(5, 14, 29, 0.92) 0%, rgba(7, 19, 39, 0.82) 38%, rgba(7, 20, 42, 0.24) 64%, rgba(7, 18, 34, 0.04) 100%),
+    linear-gradient(180deg, rgba(5, 14, 29, 0.28) 0%, transparent 26%, transparent 72%, var(--bg) 100%);
 }
 /* Decorative diagonal mecha accent stripe */
 .hero::before {
   content: "";
   position: absolute;
-  left: -40px; top: 0; bottom: 0;
+  right: -40px; top: 0; bottom: 0;
   width: 10px;
   background: linear-gradient(180deg, var(--crimson), var(--cyan));
   transform: skewX(-12deg);
@@ -219,13 +219,17 @@ body::before {
   width: 100%;
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: 96px 24px 56px;
+  padding: 156px 24px 48px;
+  display: flex;
+  justify-content: flex-end;
 }
 .hero-col {
-  max-width: 520px;
+  width: 100%;
+  max-width: 500px;
+  margin-left: auto;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 .kicker {
   display: inline-flex;
@@ -351,12 +355,13 @@ body::before {
 .uid-badge.show { display: inline-block; }
 
 @media (max-width: 820px) {
-  .hero { min-height: auto; }
-  .hero-bg img { object-position: 62% 20%; opacity: .45; }
+  .hero { min-height: auto; align-items: center; }
+  .hero-bg img { object-position: 42% 24%; opacity: .45; }
   .hero-bg::after {
     background: linear-gradient(180deg, rgba(6, 16, 31, 0.45) 0%, rgba(6, 16, 31, 0.88) 46%, var(--bg) 100%);
   }
-  .hero-inner { padding: 84px 18px 36px; }
+  .hero-inner { padding: 84px 18px 36px; justify-content: flex-start; }
+  .hero-col { margin-left: 0; max-width: none; }
 }
 
 /* Main Content Wrapper */
